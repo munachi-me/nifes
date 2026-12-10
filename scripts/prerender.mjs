@@ -36,8 +36,8 @@ try {
     const page = resolvePage(pathname);
     if (page.type === '404') continue;
     const meta = getMetadata(page);
-    const body = renderToString(React.createElement(App, { pathname }));
-    let html = template.replace('<div id="root"></div>', `<div id="root">${body}</div>`);
+    const body = renderToString(React.createElement(App, { pathname })).replace(/<link rel="preload"[^>]*\/>/g, '');
+    let html = template.replace('<html lang="en">', `<html lang="en" data-prerendered-path="${pathname}">`).replace('<div id="root"></div>', `<div id="root">${body}</div>`);
     html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(meta.title)}</title>`);
     html = html.replace(/<meta name="description" content="[^"]*"\s*\/>/, `<meta name="description" content="${escapeHtml(meta.description)}" />`);
     html = html.replace(/<meta property="og:title" content="[^"]*"\s*\/>/, `<meta property="og:title" content="${escapeHtml(meta.title)}" />`);

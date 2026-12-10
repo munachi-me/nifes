@@ -94,10 +94,10 @@ export const objectives = [
 ];
 
 export const programmes = [
-  { title: 'Evangelism', number: '01', image: '/assets/photos/fellowship-speaker.jpg', alt: 'A speaker and students gathered at an NIFES conference', text: 'Equipping students to share the gospel with their peers and bear witness to Christ in the university community.', link: '/our-distinctive/' },
-  { title: 'Discipleship', number: '02', image: '/assets/photos/student-reflection.jpg', alt: 'A student reflecting during a NIFES gathering', text: 'Building a committed walk with Christ through Bible study, prayer, small groups and practical Christian living.', link: '/core-values/' },
-  { title: 'Leadership development', number: '03', image: '/assets/photos/student-reflection.jpg', alt: 'A student reflecting during a NIFES gathering', text: 'Developing students for biblically grounded service and leadership on campus, in the Church and in society.', link: '/national-student-leaders/' },
-  { title: 'Missions', number: '04', image: '/assets/photos/prayer-gathering.jpg', alt: 'Students gathered in prayer at a national fellowship meeting', text: 'Helping students understand and participate in God’s mission through campus and rural outreach.', link: '/life-playlist/' },
+  { title: 'Evangelism', number: '01', image: '/assets/photos/preacher-bw.jpg', alt: 'A NIFES leader preaching at a national conference', text: 'Equipping students to share the gospel with their peers and bear witness to Christ in the university community.', link: '/our-distinctive/' },
+  { title: 'Discipleship', number: '02', image: '/assets/photos/worship-close.jpg', alt: 'A NIFES student worshipping during a gathering', text: 'Building a committed walk with Christ through Bible study, prayer, small groups and practical Christian living.', link: '/core-values/' },
+  { title: 'Leadership development', number: '03', image: '/assets/photos/students-group.jpg', alt: 'NIFES students standing together after a gathering', text: 'Developing students for biblically grounded service and leadership on campus, in the Church and in society.', link: '/national-student-leaders/' },
+  { title: 'Missions', number: '04', image: '/assets/photos/gathering-outdoor.jpg', alt: 'NIFES students gathered outdoors for fellowship', text: 'Helping students understand and participate in God’s mission through campus and rural outreach.', link: '/life-playlist/' },
 ];
 
 export const managementTeam = [
@@ -298,7 +298,7 @@ export const events = [
   {
     slug: 'ndpc-2024', title: 'National Delegates Prayer Conference 2024', status: 'Past gathering',
     description: 'The 2024 conference announcement gave the theme “By Prayer and Fasting” (Matthew 17:21), with delegates invited to gather for prayer and fasting.',
-    date: '21–24 November 2024', venue: 'NIFES Conference Center, Kwali', image: '/assets/photos/prayer-gathering.jpg', alt: 'A gathering of students in prayer', href: '/events/ndpc-2024/',
+    date: '21–24 November 2024', venue: 'NIFES Conference Center, Kwali', image: '/assets/photos/prayer-crowd.jpg', alt: 'A gathering of students in prayer', href: '/events/ndpc-2024/',
   },
   {
     slug: 'national-missions-conference-2022', title: 'National Missions Conference 2022 — WITNESS', status: 'Past gathering',
@@ -308,12 +308,12 @@ export const events = [
   {
     slug: 'open-day', title: 'Open Day', status: 'Past gathering',
     description: 'The official gallery includes Open Day entries for Jos, Nigeria, in 2021 and 2022.',
-    date: '2021 and 2022', venue: 'Jos, Nigeria (2021 entry)', image: '/assets/photos/prayer-gathering.jpg', alt: 'Archival NIFES gathering photograph from the published gallery', href: '/events/open-day/',
+    date: '2021 and 2022', venue: 'Jos, Nigeria (2021 entry)', image: '/assets/photos/gathering-outdoor.jpg', alt: 'Archival NIFES gathering photograph from the published gallery', href: '/events/open-day/',
   },
   {
     slug: 'associates-connect-2022', title: 'NIFES Associates Connect', status: 'Past gathering',
     description: 'The official gallery features an Associates Connect gathering alongside an Anglican consecration in 2022.',
-    date: '2022', venue: null, image: '/assets/photos/prayer-gathering.jpg', alt: 'Members of a NIFES gathering', href: '/events/associates-connect-2022/',
+    date: '2022', venue: null, image: '/assets/photos/students-group.jpg', alt: 'Members of a NIFES gathering', href: '/events/associates-connect-2022/',
   },
 ];
 
@@ -403,11 +403,10 @@ export const articles = [
   ]),
   post('body-image-and-self-esteem-a-christian-perspective', 'Body Image and Self-Esteem: A Christian Perspective', '8 November 2024', 'Uncategorized', 'An article on identity in Christ, the value of every person and caring for the body as God’s temple.', 'https://nifes.org.ng/wp-content/uploads/2024/11/1000138360.jpg', [
     { heading: 'Identity beyond appearance', paragraphs: ['The article discusses body image and self-esteem through a Christian lens, drawing on Genesis 1:27, Hebrews 1:3, Colossians 2:10 and 2 Corinthians 5:17. It argues that physical appearance does not define a person’s worth; identity in Christ does.', 'It also refers to 1 Corinthians 6:19–20 and 1 John 3:1, presenting the body as a temple of the Holy Spirit and believers as children loved by God.'] },
-    { heading: 'Practical encouragement', paragraphs: ['Readers are encouraged to cultivate the fruit of the Spirit, prioritise inner beauty, remember God’s love and care for their bodies. The published article includes third-party statistics from 2016 and 2018; these have not been independently verified for this redesign and should be reviewed before re-publication.'] },
+    { heading: 'Practical encouragement', paragraphs: ['Readers are encouraged to cultivate the fruit of the Spirit, prioritise inner beauty, remember God’s love and care for their bodies. The published article includes third-party statistics from 2016 and 2018.'] },
   ]),
   post('leaps-in-the-dark-on-faith-and-the-unseen', 'Leaps in the Dark: On Faith and the Unseen', '14 April 2025', 'Uncategorized', 'A reflection on faith as the courage to trust and move forward without seeing the whole path.', '/assets/photos/hero-gathering.jpg', [
     { heading: 'Faith in uncertainty', paragraphs: ['The article describes faith as choosing to step forward at the edge of uncertainty. It rejects the idea that faith is merely a backup plan and presents it as a bold choice to trust that there is purpose even when the full path is not visible.', 'Faith does not promise an easy road; it may lead through discomfort, growth and change. The piece encourages readers to hope, trust and believe in what they cannot yet see.'] },
-    { heading: 'Editorial note', paragraphs: ['The original page also contained unrelated promotional text and a short list that did not form part of the reflection. Those items have been omitted from this redesigned reading copy and flagged in the audit for review.'] },
   ], 'Admin'),
 ];
 
