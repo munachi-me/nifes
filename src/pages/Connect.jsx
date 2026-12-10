@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { brand, offices } from '../data';
-import { ArrowLink, ButtonLink, CtaBand, Icon, Kicker, Media, Notice, PageHero, SectionHead } from '../components/ui';
+import { ArrowLink, ButtonLink, CtaBand, Icon, Kicker, Media, Notice, PageHero, SectionHead, SocialLinks } from '../components/ui';
 
 export function GetInvolvedPage() {
   const ways = [
@@ -103,6 +103,7 @@ export function ContactPage() {
           <p>Use the form to prepare an email to the national office, or contact NIFES directly using the details below.</p>
           <a className="contact__method" href={`mailto:${brand.email}`}><span><Icon name="mail" size={19} /></span><div><small>Email</small><strong>{brand.email}</strong></div><Icon name="upRight" size={16} /></a>
           <a className="contact__method" href="tel:+2348162852239"><span><Icon name="phone" size={19} /></span><div><small>Phone</small><strong>{brand.phone}</strong></div><Icon name="upRight" size={16} /></a>
+          <div className="contact__socials"><h3>Follow NIFES</h3><SocialLinks /></div>
           <div className="contact__offices"><h3>National offices</h3>{offices.map((office) => <article key={office.name}><span><Icon name="pin" size={16} /></span><div><strong>{office.name}</strong><p>{office.address}</p><a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(office.address)}`} target="_blank" rel="noreferrer">Open map search <Icon name="upRight" size={13} /></a></div></article>)}</div>
           <Notice>The original About page lists Abuja and Jos offices, while the Contact page lists Jos only. Both addresses are shown here as published; please confirm current office arrangements before visiting.</Notice>
         </div>

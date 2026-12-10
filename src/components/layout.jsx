@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { brand } from '../data';
-import { ArrowLink, ButtonLink, Icon } from './ui';
+import { ArrowLink, ButtonLink, Icon, SocialLinks } from './ui';
 
 const navGroups = [
   {
@@ -201,11 +201,7 @@ export function Footer() {
       <div className="footer__statement">
         <Brand light />
         <p>Reaching students with the gospel, forming disciples of Jesus and preparing graduates to serve the campus, Church and society with godly values.</p>
-        <div className="footer__socials" aria-label="NIFES social media">
-          <a href={brand.social.facebook} target="_blank" rel="noreferrer" aria-label="NIFES on Facebook">Facebook</a>
-          <a href={brand.social.x} target="_blank" rel="noreferrer" aria-label="NIFES on X">X</a>
-          <a href={brand.social.instagram} target="_blank" rel="noreferrer" aria-label="NIFES on Instagram">Instagram</a>
-        </div>
+        <SocialLinks light />
       </div>
       <div className="footer__col"><h3>Discover</h3><a href="/about-us/">About NIFES</a><a href="/our-history/">Our history</a><a href="/our-distinctive/">Our distinctiveness</a><a href="/core-values/">Core values</a><a href="/our-doctrinal-statement/">What we believe</a><a href="/ifes/">IFES partnership</a></div>
       <div className="footer__col"><h3>Ministry</h3><a href="/programmes/">Programmes</a><a href="/areas-zones/">Areas &amp; zones</a><a href="/upcoming-events/">Events</a><a href="/nacfnigeria/">NACF</a><a href="/national-student-leaders/">Student leaders</a><a href="/godly-investment/">Giving</a></div>
