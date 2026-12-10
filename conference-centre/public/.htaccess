@@ -1,0 +1,13 @@
+# The site is fully pre-rendered. Unknown paths receive the branded 404 page.
+ErrorDocument 404 /404.html
+
+# The original site exposed the WordPress starter post; keep the legacy URL useful.
+Redirect 301 /2021/09/06/hello-world/ /
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+</IfModule>
