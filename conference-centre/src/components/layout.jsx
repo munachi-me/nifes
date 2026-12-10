@@ -5,7 +5,7 @@ import { ArrowLink, ButtonLink, Icon, SocialLinks } from './ui';
 export function Brand({ light = false, onClick }) {
   return <a href="/" className={`brand ${light ? 'brand--light' : ''}`} aria-label="NIFES Conference Centre home" onClick={onClick}>
     <img src="/assets/brand/nifes-logo.png" alt="NIFES logo" width="48" height="48" />
-    <span className="brand__words"><small>NIFES</small><strong>Conference Centre</strong></span>
+    <span className="brand__words"><strong>NIFES</strong><small>Conference Centre</small></span>
   </a>;
 }
 
@@ -44,7 +44,7 @@ function MobileNav({ open, close, pathname, toggleRef }) {
     <button type="button" className="mobile-shell__backdrop" aria-label="Close navigation" tabIndex={-1} onClick={close} />
     <div className="mobile-panel" id="mobile-navigation" ref={panelRef} role="dialog" aria-modal="true" aria-label="Conference Centre navigation">
       <div className="mobile-panel__head">
-        <Brand onClick={close} />
+        <Brand light onClick={close} />
         <button type="button" className="mobile-panel__close" onClick={close} aria-label="Close menu"><Icon name="close" size={24} /></button>
       </div>
       <nav className="mobile-nav" aria-label="Mobile navigation">

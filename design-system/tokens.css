@@ -1,0 +1,78 @@
+/* ==========================================================================
+   NIFES ecosystem design tokens
+   --------------------------------------------------------------------------
+   Shared source of truth for the national website and the Conference Centre.
+   Project-specific layouts may differ, but these values should not.
+
+   Breakpoints intentionally documented here rather than stored as custom
+   properties: CSS media queries cannot reliably consume custom properties.
+   Shared max-width breakpoints:
+     1240px | 1080px | 940px | 760px | 520px
+   ========================================================================== */
+:root {
+  /* Brand palette — derived from the NIFES identity */
+  --ink: #14131c;
+  --ink-2: #24222f;
+  --indigo: #20246b;
+  --indigo-deep: #0b0c26;
+  --indigo-mid: #171a4d;
+  --magenta: #d21a78;
+  --magenta-hot: #ef2d92;
+  --magenta-soft: #ff8ec4;
+  --ivory: #f7f3ea;
+  --ivory-2: #efe8da;
+  --sand: #ded3bd;
+  --sand-deep: #a8875f;
+  --paper: #fffdf8;
+  --paper-2: #f3ede1;
+  --white: #fffdf8;
+  --muted: #6b6672;
+  --muted-light: #a9a4ad;
+
+  /* Lines and surfaces */
+  --line: rgba(20, 19, 28, .15);
+  --line-strong: rgba(20, 19, 28, .3);
+  --line-light: rgba(247, 243, 234, .2);
+
+  /* Type families */
+  --serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --sans: 'Manrope Variable', Manrope, 'Helvetica Neue', Arial, sans-serif;
+  --mono: 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace;
+
+  /* Type scale — same role, same size across both sites */
+  --text-body: 1.0625rem;
+  --text-body-lg: clamp(1.1875rem, 1.08rem + .35vw, 1.3125rem);
+  --text-secondary: .9375rem;
+  --text-small: .875rem;
+  --text-hero-copy: clamp(1.0625rem, 1.35vw, 1.25rem);
+  --text-label: .75rem;
+  --text-micro: .6875rem;
+  --leading-body: 1.7;
+  --leading-tight: 1.08;
+
+  /* Compatibility aliases used by the national site's readability pass */
+  --read-body: var(--text-body);
+  --read-body-lg: var(--text-body-lg);
+  --read-secondary: var(--text-secondary);
+  --read-label: var(--text-label);
+
+  /* Layout */
+  --container: 1360px;
+  --gutter: clamp(20px, 5vw, 72px);
+  --header-h: 78px;
+  --section-pad: clamp(72px, 9vw, 130px);
+
+  /* Shape, elevation, motion */
+  --radius-none: 0;
+  --radius-sm: 2px;
+  --radius-round: 50%;
+  --shadow-header: 0 14px 40px rgba(11, 12, 38, .09);
+  --shadow-soft: 0 8px 30px rgba(11, 12, 38, .04);
+  --duration-fast: .18s;
+  --duration-base: .22s;
+  --duration-slow: .8s;
+  --ease-standard: ease;
+  --ease-out: cubic-bezier(.22, .61, .36, 1);
+
+  color-scheme: light;
+}
