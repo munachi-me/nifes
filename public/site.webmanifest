@@ -1,0 +1,11 @@
+{
+  "name": "NIFES — Nigeria Fellowship of Evangelical Students",
+  "short_name": "NIFES",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f6f2",
+  "theme_color": "#17234b",
+  "icons": [
+    { "src": "/assets/brand/nifes-logo.png", "sizes": "500x500", "type": "image/png" }
+  ]
+}
