@@ -1,0 +1,11 @@
+{
+  "name": "NIFES Conference Centre — Land of Promise",
+  "short_name": "NIFES Conference Centre",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbf8f1",
+  "theme_color": "#041d2e",
+  "icons": [
+    { "src": "/assets/brand/nifes-logo.png", "sizes": "500x500", "type": "image/png" }
+  ]
+}
